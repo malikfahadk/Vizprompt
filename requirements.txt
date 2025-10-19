@@ -4,3 +4,11 @@ gradio
 pillow
 numpy
 web: python vizprompt.py
+torch
+open_clip_torch
+gradio
+Pillow
+numpy
+google-generativeai
+flask
+
